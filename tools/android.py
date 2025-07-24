@@ -24,7 +24,7 @@ def exists(env):
 
 # This must be kept in sync with the value in https://github.com/godotengine/godot/blob/master/platform/android/detect.py#L58.
 def get_ndk_version():
-    return "23.2.8568313"
+    return "27.1.12297006"
 
 
 def get_android_ndk_root(env):
